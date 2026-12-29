@@ -5,7 +5,8 @@ Lets OctoPrint connect over USB to the Monoprice MP Mini Delta V2 (P/N 21666, ma
 The printer is held in reset for as long as the serial port's DTR signal is on, and OctoPrint turns DTR on when it connects. This plugin opens the port with DTR and RTS off.
 
 > [!NOTE]
-> AI was used to create this plugin.
+> AI was used to create this plugin. It was diagnosed and tested on a real printer.
+>
 > For how the fault was found and how the code works, see [how-it-works.md](how-it-works.md).
 
 ## Do you have this problem?
